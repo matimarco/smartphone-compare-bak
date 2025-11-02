@@ -1,0 +1,62 @@
+# -----------------------------
+# Go build artifacts
+# -----------------------------
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# -----------------------------
+# Go coverage and profiling
+# -----------------------------
+*.cover
+*.cov
+coverage.*
+*.prof
+*.pprof
+
+# -----------------------------
+# Build and vendor directories
+# -----------------------------
+/bin/
+/build/
+/dist/
+/vendor/
+/tmp/
+
+# -----------------------------
+# Logs & temporary files
+# -----------------------------
+*.log
+*.tmp
+*.bak
+
+# -----------------------------
+# Configuration files
+# -----------------------------
+.env
+.env.local
+.env.*
+.envrc
+
+# -----------------------------
+# IDE/editor specific
+# -----------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# -----------------------------
+# OS specific files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Docker
+# -----------------------------
+docker-compose.override.yml
